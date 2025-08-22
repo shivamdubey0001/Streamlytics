@@ -1,0 +1,37 @@
+{
+  "default_file": "sample_data/netflix_viewing_history.csv",
+  "paths": {
+    "data_dir": "sample_data",
+    "exports_dir": "exports",
+    "logs_file": "logs.csv"
+  },
+  "date": {
+    "format": "auto",
+    "timezone": "local"
+  },
+  "filters": {
+    "profile": null,
+    "include_kids_profiles": false,
+    "min_duration_minutes": 5,
+    "languages": []
+  },
+  "analysis": {
+    "top_n": 10,
+    "resample": "M",
+    "binge_gap_hours": 24
+  },
+  "charts": {
+    "save": true,
+    "show": false,
+    "dpi": 120
+  },
+  "safety": {
+    "strict_parsing": true,
+    "drop_duplicates": true,
+    "fill_missing_duration_minutes": 0
+  },
+  "app": {
+    "version": "1.0.0",
+    "first_run": true
+  }
+}
